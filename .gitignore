@@ -1,0 +1,23 @@
+.env
+.env.local
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Prisma
+prisma/migrations/
+
+# Uploads
+public/uploads/*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
